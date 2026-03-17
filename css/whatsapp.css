@@ -1,0 +1,177 @@
+/* ── WhatsApp Button Shared ── */
+.btn-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  background: #25D366;
+  color: #fff !important;
+  border-radius: var(--radius-full);
+  font-family: var(--font-display);
+  font-weight: 600;
+  transition: background var(--transition-base), transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.btn-whatsapp:hover {
+  background: #128C7E;
+  transform: translateY(-2px);
+}
+
+/* WA-1 — Hero inline */
+.btn-whatsapp-hero {
+  padding: 0.875rem 1.75rem;
+  font-size: 0.95rem;
+  animation: pulseGlowGreen 2.5s ease-in-out infinite;
+}
+
+@keyframes pulseGlowGreen {
+  0%, 100% { box-shadow: 0 0 12px rgba(37,211,102,0.3); }
+  50%       { box-shadow: 0 0 30px rgba(37,211,102,0.7), 0 0 50px rgba(37,211,102,0.2); }
+}
+
+/* WA-2 — Fixed floating button */
+#wa-float {
+  position: fixed;
+  bottom: var(--space-8);
+  right: var(--space-6);
+  z-index: 999;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #25D366;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+  transition: background var(--transition-base), transform var(--transition-base), box-shadow var(--transition-base);
+  animation: waBounce 1.5s ease-in-out infinite;
+}
+
+#wa-float:hover {
+  background: #128C7E;
+  box-shadow: 0 6px 30px rgba(37,211,102,0.6);
+  animation: none;
+  transform: translateY(-4px);
+}
+
+#wa-float:hover i {
+  animation: waSpin 0.4s ease forwards;
+}
+
+@keyframes waBounce {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-6px); }
+}
+
+@keyframes waSpin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+/* WA-3 — Banner after services */
+#wa-banner {
+  padding-block: var(--space-10);
+  background: linear-gradient(135deg, rgba(18,40,25,0.9), rgba(10,30,20,0.95));
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-top: 1px solid rgba(37,211,102,0.2);
+  border-bottom: 1px solid rgba(37,211,102,0.2);
+}
+
+.wa-banner-inner {
+  text-align: center;
+}
+
+.wa-banner-inner h3 {
+  font-size: clamp(1.2rem, 3vw, 1.75rem);
+  margin-bottom: var(--space-2);
+}
+
+.wa-banner-inner p {
+  font-size: 0.95rem;
+  margin-bottom: var(--space-6);
+  max-width: 500px;
+  margin-inline: auto;
+}
+
+.btn-whatsapp-banner {
+  position: relative;
+  overflow: hidden;
+  padding: 1rem 2.5rem;
+  font-size: 1.05rem;
+}
+
+.btn-whatsapp-banner::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.25), transparent);
+  animation: waShimmer 2.5s ease-in-out infinite;
+}
+
+@keyframes waShimmer {
+  0%   { left: -100%; }
+  100% { left: 200%; }
+}
+
+/* WA-4 — Contact section */
+.btn-whatsapp-contact {
+  padding: 1rem 1.75rem;
+  font-size: 1rem;
+  width: 100%;
+  justify-content: center;
+}
+
+.btn-whatsapp-contact:hover {
+  animation: waWiggle 0.5s ease;
+}
+
+@keyframes waWiggle {
+  0%   { transform: rotate(0deg); }
+  20%  { transform: rotate(-8deg); }
+  40%  { transform: rotate(8deg); }
+  60%  { transform: rotate(-5deg); }
+  80%  { transform: rotate(5deg); }
+  100% { transform: rotate(0deg); }
+}
+
+/* WA-5 — Footer outline */
+.btn-whatsapp-footer {
+  position: relative;
+  padding: 0.6rem 1.25rem;
+  font-size: 0.85rem;
+  background: transparent;
+  border: 2px solid #25D366;
+  color: #25D366 !important;
+  overflow: hidden;
+}
+
+.btn-whatsapp-footer::before {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  background: conic-gradient(from 0deg, #25D366, #128C7E, #25D366);
+  border-radius: var(--radius-full);
+  z-index: -1;
+  opacity: 0;
+  transition: opacity var(--transition-base);
+  animation: waBorderFlow 2s linear infinite;
+}
+
+.btn-whatsapp-footer:hover::before {
+  opacity: 1;
+}
+
+.btn-whatsapp-footer:hover {
+  background: rgba(37,211,102,0.1);
+  transform: translateY(-2px);
+}
+
+@keyframes waBorderFlow {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}

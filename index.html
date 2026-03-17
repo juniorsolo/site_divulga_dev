@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Criamos sites modernos, rápidos e que convertem. Do design à implantação, cuidamos de tudo para você." />
+  <title>DevSite — Criação e Implantação de Sites Profissionais</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/nav.css" />
+  <link rel="stylesheet" href="css/hero.css" />
+  <link rel="stylesheet" href="css/services.css" />
+  <link rel="stylesheet" href="css/process.css" />
+  <link rel="stylesheet" href="css/tech.css" />
+  <link rel="stylesheet" href="css/portfolio.css" />
+  <link rel="stylesheet" href="css/testimonials.css" />
+  <link rel="stylesheet" href="css/contact.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <link rel="stylesheet" href="css/whatsapp.css" />
+  <link rel="stylesheet" href="css/modal.css" />
+</head>
+<body>
+
+<!-- ══════════════════════════════════════
+  NAV
+══════════════════════════════════════ -->
+<header id="navbar" role="banner">
+  <div class="container">
+    <nav class="nav-inner" aria-label="Navegação principal">
+      <a href="#hero" class="nav-logo">Dev<span>Site</span></a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#processo">Como Funciona</a></li>
+        <li><a href="#tecnologias">Diferenciais</a></li>
+        <li><a href="#portfolio">Portfólio</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+
+      <a href="#contato" class="btn btn-primary nav-cta">Solicitar Orçamento</a>
+
+      <button class="nav-hamburger" id="nav-hamburger" aria-expanded="false" aria-label="Abrir menu" aria-controls="nav-mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <div class="nav-mobile-menu" id="nav-mobile-menu" role="navigation" aria-label="Menu mobile">
+      <a href="#servicos">Serviços</a>
+      <a href="#processo">Como Funciona</a>
+      <a href="#tecnologias">Diferenciais</a>
+      <a href="#portfolio">Portfólio</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#contato">Contato</a>
+      <a href="#contato" class="btn btn-primary" style="text-align:center;justify-content:center;">Solicitar Orçamento</a>
+    </div>
+  </div>
+</header>
+
+
+<!-- ══════════════════════════════════════
+  HERO
+══════════════════════════════════════ -->
+<section id="hero" aria-label="Apresentação">
+  <canvas id="hero-canvas" style="width:100%;height:100%;"></canvas>
+  <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+  <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
+
+  <div class="container hero-content">
+    <div class="hero-badge" aria-hidden="true">
+      <i class="fa-solid fa-circle" style="color:var(--color-success);"></i>
+      Disponível para novos projetos
+    </div>
+
+    <h1 class="hero-title">
+      <span class="line">Sites que</span>
+      <span class="line gradient-text">Geram Resultados</span>
+      <span class="line">de Verdade</span>
+    </h1>
+
+    <p class="hero-subtitle">
+      Design moderno, código limpo e entrega rápida. Transformamos a presença digital do seu negócio em sua maior ferramenta de vendas.
+    </p>
+
+    <div id="rotating-phrase-wrapper" aria-live="polite">
+      <p id="rotating-phrase"></p>
+    </div>
+
+    <div class="hero-ctas">
+      <a href="#contato" class="btn btn-primary">
+        <i class="fa-solid fa-rocket"></i>
+        Quero meu site agora
+      </a>
+      <a href="https://wa.me/5511982301893" target="_blank" rel="noopener" class="btn btn-whatsapp btn-whatsapp-hero">
+        <i class="fab fa-whatsapp"></i>
+        Falar no WhatsApp
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-scroll" aria-hidden="true">
+    <span>scroll</span>
+    <i class="fa-solid fa-chevron-down"></i>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+  SERVIÇOS
+══════════════════════════════════════ -->
+<section id="servicos" class="section" aria-labelledby="servicos-title">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label reveal" data-delay="0">O que fazemos</span>
+      <h2 id="servicos-title" class="reveal" data-delay="100">Soluções completas para<br /><span class="gradient-text">sua presença digital</span></h2>
+      <p class="reveal" data-delay="200">De sites institucionais a lojas virtuais, entregamos cada projeto com atenção aos detalhes e foco em resultados.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <article class="service-card reveal" data-delay="100">
+        <div class="service-icon"><i class="fa-solid fa-palette"></i></div>
+        <h3>Design Personalizado</h3>
+        <p>Criamos layouts exclusivos que traduzem a identidade da sua marca e encantam seus clientes desde o primeiro clique.</p>
+        <span class="service-tag">UI / UX Design</span>
+      </article>
+
+      <article class="service-card reveal" data-delay="200">
+        <div class="service-icon"><i class="fa-solid fa-code"></i></div>
+        <h3>Desenvolvimento Web</h3>
+        <p>Código limpo, semântico e performático. Sites que carregam rápido e funcionam perfeitamente em todos os dispositivos.</p>
+        <span class="service-tag">HTML · CSS · JS</span>
+      </article>
+
+      <article class="service-card reveal" data-delay="300">
+        <div class="service-icon"><i class="fa-solid fa-cloud-arrow-up"></i></div>
+        <h3>Deploy & Hospedagem</h3>
+        <p>Publicamos seu site em servidores de alta disponibilidade com SSL.</p>
+        <span class="service-tag">LocaWeb</span>
+      </article>
+
+      <article class="service-card reveal" data-delay="100">
+        <div class="service-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+        <h3>SEO Técnico</h3>
+        <p>Otimização para que seu negócio apareça no Google Maps e atraia clientes que realmente procuram o que você oferece.</p>
+        <span class="service-tag">Google · Maps</span>
+      </article>
+
+      <article class="service-card reveal" data-delay="200">
+        <div class="service-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+        <h3>Design Responsivo</h3>
+        <p>Experiência perfeita em celulares, tablets e desktops. Seu site sempre bonito, não importa o tamanho da tela.</p>
+        <span class="service-tag">Mobile-First</span>
+      </article>
+
+      <article class="service-card reveal" data-delay="300">
+        <div class="service-icon"><i class="fa-solid fa-gauge-high"></i></div>
+        <h3>Performance & Velocidade</h3>
+        <p>Sites rápidos convertem mais. Otimizamos imagens, código e cache.</p>
+        <span class="service-tag">Codigo limpo - carregamento sobre demanda</span>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+  WHATSAPP BANNER (WA-3)
+══════════════════════════════════════ -->
+<div id="wa-banner" aria-label="Contato rápido WhatsApp">
+  <div class="container wa-banner-inner">
+    <h3 class="reveal">Prefere falar antes de decidir? <span class="gradient-text">Sem problema.</span></h3>
+    <p class="reveal" data-delay="100">Tire todas as suas dúvidas agora mesmo. Resposta rápida, sem compromisso.</p>
+    <a href="https://wa.me/5511982301893" target="_blank" rel="noopener"
+       class="btn btn-whatsapp btn-whatsapp-banner reveal" data-delay="200">
+      <i class="fab fa-whatsapp"></i>
+      Chamar no WhatsApp agora
+    </a>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════
+  PROCESSO
+══════════════════════════════════════ -->
+<section id="processo" class="section" aria-labelledby="processo-title">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label reveal">Como funciona</span>
+      <h2 id="processo-title" class="reveal" data-delay="100">Do zero ao ar em<br /><span class="gradient-text">4 passos simples</span></h2>
+      <p class="reveal" data-delay="200">Um processo transparente, sem surpresas. Você acompanha cada etapa.</p>
+    </div>
+
+    <div class="process-steps">
+      <div class="process-connector" aria-hidden="true"></div>
+
+      <!-- Passo 1 -->
+      <div class="process-step">
+        <div class="process-number-wrap reveal-left">
+          <span class="process-number" aria-hidden="true">01</span>
+        </div>
+        <div class="process-step-content reveal-right">
+          <div class="process-step-icon"><i class="fa-solid fa-comments"></i></div>
+          <p class="process-step-badge"><i class="fa-solid fa-circle" style="font-size:6px;"></i> Passo 1</p>
+          <h3>Briefing & Estratégia</h3>
+          <p>Entendemos seu negócio, público-alvo e objetivos. Definimos juntos o que o site precisa fazer por você antes de escrever uma linha de código.</p>
+        </div>
+      </div>
+
+      <!-- Passo 2 -->
+      <div class="process-step">
+        <div class="process-number-wrap reveal-right">
+          <span class="process-number" aria-hidden="true">02</span>
+        </div>
+        <div class="process-step-content reveal-left">
+          <div class="process-step-icon"><i class="fa-solid fa-pen-nib"></i></div>
+          <p class="process-step-badge"><i class="fa-solid fa-circle" style="font-size:6px;"></i> Passo 2</p>
+          <h3>Design & Prototipação</h3>
+          <p>Criamos o layout visual completo. Você vê o esboço de como o site ficará antes do desenvolvimento começar.</p>
+        </div>
+      </div>
+
+      <!-- Passo 3 -->
+      <div class="process-step">
+        <div class="process-number-wrap reveal-left">
+          <span class="process-number" aria-hidden="true">03</span>
+        </div>
+        <div class="process-step-content reveal-right">
+          <div class="process-step-icon"><i class="fa-solid fa-laptop-code"></i></div>
+          <p class="process-step-badge"><i class="fa-solid fa-circle" style="font-size:6px;"></i> Passo 3</p>
+          <h3>Desenvolvimento</h3>
+          <p>Construímos o site com código de qualidade, responsivo, rápido e seguro. Você acompanha o progresso em tempo real.</p>
+        </div>
+      </div>
+
+      <!-- Passo 4 -->
+      <div class="process-step">
+        <div class="process-number-wrap reveal-right">
+          <span class="process-number" aria-hidden="true">04</span>
+        </div>
+        <div class="process-step-content reveal-left">
+          <div class="process-step-icon"><i class="fa-solid fa-circle-check"></i></div>
+          <p class="process-step-badge"><i class="fa-solid fa-circle" style="font-size:6px;"></i> Passo 4</p>
+          <h3>Entrega & Suporte</h3>
+          <p>Publicamos o site, configuramos o domínio e o e-mail. Oferecemos suporte contínuo caso deseje.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+  DIFERENCIAIS
+══════════════════════════════════════ -->
+<section id="tecnologias" class="section" aria-labelledby="tech-title">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label reveal">Nossos diferenciais</span>
+      <h2 id="tech-title" class="reveal" data-delay="100">O que você ganha com<br /><span class="gradient-text">um site nosso</span></h2>
+    </div>
+
+    <div class="diferenciais-grid">
+
+      <div class="diferencial-card reveal" data-delay="100">
+        <div class="diferencial-emoji">⚡</div>
+        <h3>Sites rápidos</h3>
+        <p>Carregamento em menos de 3 segundos — seus visitantes ficam, não escapam.</p>
+      </div>
+
+      <div class="diferencial-card reveal" data-delay="200">
+        <div class="diferencial-emoji">📱</div>
+        <h3>Design responsivo</h3>
+        <p>Perfeito no celular, tablet e desktop — onde seu cliente estiver.</p>
+      </div>
+
+      <div class="diferencial-card reveal" data-delay="300">
+        <div class="diferencial-emoji">🚀</div>
+        <h3>Alta performance no Google</h3>
+        <p>Otimizado para aparecer nas buscas e conquistar mais clientes organicamente.</p>
+      </div>
+
+      <div class="diferencial-card reveal" data-delay="400">
+        <div class="diferencial-emoji">🔒</div>
+        <h3>Segurança SSL</h3>
+        <p>Certificado de segurança incluído — seu site protegido e confiável.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+  PORTFÓLIO
+══════════════════════════════════════ -->
+<section id="portfolio" class="section" aria-labelledby="portfolio-title">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label reveal">Trabalhos recentes</span>
+      <h2 id="portfolio-title" class="reveal" data-delay="100">Projetos que nos<br /><span class="gradient-text">orgulham entregar</span></h2>
+      <p class="reveal" data-delay="200">Uma amostra dos sites que criamos para clientes de diferentes segmentos.</p>
+    </div>
+
+    <div class="portfolio-grid">
+
+      <article class="portfolio-card reveal" data-delay="100">
+        <div class="portfolio-thumb">
+          <div class="portfolio-thumb-bg portfolio-thumb-bg-1">🏥</div>
+          <div class="portfolio-overlay">
+            <a href="#" class="portfolio-overlay-btn portfolio-overlay-btn-primary" aria-label="Ver projeto Clínica Saúde Plena">
+              <i class="fa-solid fa-eye"></i> Ver site
+            </a>
+          </div>
+        </div>
+        <div class="portfolio-info">
+          <h3>Clínica Saúde Plena</h3>
+          <p>Site institucional com agendamento online, área do paciente e integração com WhatsApp.</p>
+          <div class="portfolio-tags">
+            <span class="portfolio-tag">Next.js</span>
+            <span class="portfolio-tag">TypeScript</span>
+            <span class="portfolio-tag">Tailwind</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="portfolio-card reveal" data-delay="200">
+        <div class="portfolio-thumb">
+          <div class="portfolio-thumb-bg portfolio-thumb-bg-2">🛍️</div>
+          <div class="portfolio-overlay">
+            <a href="#" class="portfolio-overlay-btn portfolio-overlay-btn-primary" aria-label="Ver projeto Moda Estúdio">
+              <i class="fa-solid fa-eye"></i> Ver site
+            </a>
+          </div>
+        </div>
+        <div class="portfolio-info">
+          <h3>Moda Estúdio</h3>
+          <p>E-commerce de moda com filtros avançados, carrinho dinâmico e checkout integrado.</p>
+          <div class="portfolio-tags">
+            <span class="portfolio-tag">React</span>
+            <span class="portfolio-tag">Node.js</span>
+            <span class="portfolio-tag">Stripe</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="portfolio-card reveal" data-delay="300">
+        <div class="portfolio-thumb">
+          <div class="portfolio-thumb-bg portfolio-thumb-bg-3">🍕</div>
+          <div class="portfolio-overlay">
+            <a href="#" class="portfolio-overlay-btn portfolio-overlay-btn-primary" aria-label="Ver projeto Pizzaria do Chef">
+              <i class="fa-solid fa-eye"></i> Ver site
+            </a>
+          </div>
+        </div>
+        <div class="portfolio-info">
+          <h3>Pizzaria do Chef</h3>
+          <p>Cardápio digital com pedidos via WhatsApp, galeria de fotos e horários de funcionamento.</p>
+          <div class="portfolio-tags">
+            <span class="portfolio-tag">HTML</span>
+            <span class="portfolio-tag">CSS</span>
+            <span class="portfolio-tag">JavaScript</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+  DEPOIMENTOS
+══════════════════════════════════════ -->
+<section id="depoimentos" class="section" aria-labelledby="depoimentos-title">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label reveal">Clientes felizes</span>
+      <h2 id="depoimentos-title" class="reveal" data-delay="100">O que dizem sobre<br /><span class="gradient-text">nosso trabalho</span></h2>
+    </div>
+  </div>
+
+  <div class="container" style="padding-inline: 0;">
+    <div class="testimonials-track-wrapper" role="region" aria-label="Depoimentos de clientes">
+      <div class="testimonials-track">
+
+        <article class="testimonial-card">
+          <div class="testimonial-stars" aria-label="5 estrelas">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-text">"O site ficou incrível! Recebo elogios de todos os clientes. Em menos de 2 semanas do briefing já estava no ar. Superou minhas expectativas em tudo."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" aria-hidden="true">AS</div>
+            <div class="testimonial-author-info">
+              <strong>Ana Souza</strong>
+              <span>Proprietária · Clínica Saúde Plena</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="testimonial-stars" aria-label="5 estrelas">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-text">"Triplicamos as vendas online no primeiro mês depois do novo site. O processo foi transparente e o suporte pós-lançamento fez toda a diferença."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" aria-hidden="true">RC</div>
+            <div class="testimonial-author-info">
+              <strong>Ricardo Costa</strong>
+              <span>CEO · Moda Estúdio</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="testimonial-stars" aria-label="5 estrelas">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-text">"Finalmente apareço no Google! Aumentou muito o número de ligações e reservas. Eles explicaram tudo de forma simples e sem termos complicados."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" aria-hidden="true">MO</div>
+            <div class="testimonial-author-info">
+              <strong>Marcos Oliveira</strong>
+              <span>Dono · Pizzaria do Chef</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <div class="testimonials-dots" role="tablist" aria-label="Navegar depoimentos">
+      <button class="testimonials-dot active" role="tab" aria-label="Depoimento 1" aria-selected="true"></button>
+      <button class="testimonials-dot" role="tab" aria-label="Depoimento 2" aria-selected="false"></button>
+      <button class="testimonials-dot" role="tab" aria-label="Depoimento 3" aria-selected="false"></button>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+  CONTATO
+══════════════════════════════════════ -->
+<section id="contato" class="section" aria-labelledby="contato-title">
+  <div class="container">
+
+    <div class="section-header">
+      <span class="section-label reveal">Vamos conversar</span>
+      <h2 id="contato-title" class="reveal" data-delay="100">Pronto para ter um site<br /><span class="gradient-text">que realmente vende?</span></h2>
+    </div>
+
+    <div class="contact-grid">
+
+      <!-- Left: CTA copy -->
+      <div class="contact-copy reveal-left">
+        <p>Preencha o formulário ou nos chame no WhatsApp. Respondemos em até 2 horas úteis com uma proposta personalizada.</p>
+
+        <ul class="contact-perks" aria-label="Nossos diferenciais">
+          <li class="contact-perk">
+            <div class="contact-perk-icon"><i class="fa-solid fa-bolt"></i></div>
+            <div class="contact-perk-text">
+              <strong>Entrega rápida</strong>
+              <span>Sites prontos em 2 a 7 dias úteis</span>
+            </div>
+          </li>
+          <li class="contact-perk">
+            <div class="contact-perk-icon"><i class="fa-solid fa-headset"></i></div>
+            <div class="contact-perk-text">
+              <strong>Suporte contínuo</strong>
+              <span>Atendimento e suporte pós-entrega caso queira contratar</span>
+            </div>
+          </li>
+          <li class="contact-perk">
+            <div class="contact-perk-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <div class="contact-perk-text">
+              <strong>Sem surpresas</strong>
+              <span>Preço fechado, contrato transparente, sem valor oculto</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Right: Form -->
+      <div class="contact-form-card reveal-right">
+        <form id="contact-form" novalidate aria-label="Formulário de contato">
+
+          <div class="form-group">
+            <label for="f-nome">Nome completo *</label>
+            <input type="text" id="f-nome" name="nome" placeholder="João Silva" required autocomplete="name" />
+            <span class="form-error-msg" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="f-email">E-mail *</label>
+            <input type="email" id="f-email" name="email" placeholder="joao@empresa.com" required autocomplete="email" />
+            <span class="form-error-msg" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="f-tel">WhatsApp / Telefone *</label>
+            <input type="tel" id="f-tel" name="tel" placeholder="(11) 99999-9999" required autocomplete="tel" />
+            <span class="form-error-msg" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="f-servico">Serviço de interesse *</label>
+            <select id="f-servico" name="servico" required>
+              <option value="">Selecione um serviço…</option>
+              <option value="landing">Landing page</option>
+              <option value="institucional">Site institucional</option>
+              <option value="ecommerce">Loja virtual</option>
+              <option value="redesign">Redesign de site existente</option>
+              <option value="manutencao">Manutenção / Suporte</option>
+              <option value="outro">Outro</option>
+            </select>
+            <span class="form-error-msg" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="f-msg">Conte sobre seu projeto</label>
+            <textarea id="f-msg" name="msg" rows="4" placeholder="Descreva brevemente o que você precisa…"></textarea>
+            <span class="form-error-msg" role="alert"></span>
+          </div>
+
+          <div class="form-submit-row">
+            <button type="submit" class="btn btn-primary btn-submit">
+              <i class="fa-solid fa-paper-plane"></i>
+              Enviar mensagem
+            </button>
+            <a href="https://wa.me/5511982301893" target="_blank" rel="noopener"
+               class="btn btn-whatsapp btn-whatsapp-contact">
+              <i class="fab fa-whatsapp"></i>
+              Prefere o WhatsApp? Clique aqui
+            </a>
+          </div>
+
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Toast -->
+<div id="form-toast" role="status" aria-live="polite">
+  <i class="fa-solid fa-circle-check"></i>
+  Mensagem enviada! Retornaremos em breve.
+</div>
+
+
+<!-- ══════════════════════════════════════
+  RODAPÉ
+══════════════════════════════════════ -->
+<footer id="rodape" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+
+      <!-- Brand -->
+      <div class="footer-brand">
+        <a href="#hero" class="nav-logo">Dev<span>Site</span></a>
+        <p>Criamos sites profissionais que geram resultados reais para negócios como o seu. Do design à entrega, sem complicação.</p>
+        <div class="footer-social" aria-label="Redes sociais">
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <!-- Links -->
+      <div class="footer-col">
+        <h4>Navegação</h4>
+        <ul class="footer-links">
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#processo">Como Funciona</a></li>
+          <li><a href="#portfolio">Portfólio</a></li>
+          <li><a href="#depoimentos">Depoimentos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="footer-col">
+        <h4>Contato rápido</h4>
+        <ul class="footer-links">
+          <li><a href="mailto:contato@devsite.com.br"><i class="fa-solid fa-envelope" style="margin-right:6px;"></i>contato@devsite.com.br</a></li>
+          <li>
+            <a href="https://wa.me/5511982301893" target="_blank" rel="noopener"
+               class="btn btn-whatsapp btn-whatsapp-footer" style="margin-top:var(--space-2);">
+              <i class="fab fa-whatsapp"></i>
+              WhatsApp
+            </a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span id="ano"></span> DevSite. Feito com <span class="love">♥</span> no Brasil.</p>
+      <p>Todos os direitos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+
+<!-- ══════════════════════════════════════
+  WHATSAPP FLOAT (WA-2)
+══════════════════════════════════════ -->
+<a href="https://wa.me/5511982301893" id="wa-float" target="_blank" rel="noopener"
+   aria-label="Falar no WhatsApp" title="Falar no WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+
+<!-- ══════════════════════════════════════
+  MODAL DE BOAS-VINDAS
+══════════════════════════════════════ -->
+<div id="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div id="modal-box">
+    <button id="modal-close" aria-label="Fechar modal">&times;</button>
+
+    <div class="modal-icon" aria-hidden="true">
+      <i class="fa-solid fa-wand-magic-sparkles"></i>
+    </div>
+
+    <h2 id="modal-title" class="gradient-text">Bem-vindo(a)! 👋</h2>
+    <p class="modal-subtitle">Transformamos ideias em sites que geram resultados.</p>
+
+    <ul class="modal-bullets" aria-label="Nossos diferenciais">
+      <li class="modal-bullet">
+        <i class="fa-solid fa-circle-check"></i>
+        <span><strong>Site no ar de 24horas à 5 dias úteis</strong> — entrega rápida sem abrir mão da qualidade</span>
+      </li>
+      <li class="modal-bullet">
+        <i class="fa-solid fa-circle-check"></i>
+        <span><strong>Suporte contínuo</strong> — estamos com você depois da entrega</span>
+      </li>
+      <li class="modal-bullet">
+        <i class="fa-solid fa-circle-check"></i>
+        <span><strong>Sem mensalidade surpresa</strong> — preço fechado e transparente</span>
+      </li>
+    </ul>
+
+    <div class="modal-actions">
+      <button id="modal-primary-btn" class="btn btn-primary">
+        <i class="fa-solid fa-rocket"></i>
+        Quero meu site agora
+      </button>
+      <a href="https://wa.me/5511982301893" target="_blank" rel="noopener"
+         class="btn btn-whatsapp">
+        <i class="fab fa-whatsapp"></i>
+        Falar no WhatsApp
+      </a>
+    </div>
+  </div>
+</div>
+
+
+<!-- Scripts -->
+<script src="js/scroll.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/hero.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>

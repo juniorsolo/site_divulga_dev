@@ -1,0 +1,123 @@
+#processo {
+  position: relative;
+  overflow: hidden;
+}
+
+.process-steps {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+  position: relative;
+}
+
+.process-connector {
+  display: none;
+  position: absolute;
+  left: 50%;
+  top: 0;
+  transform: translateX(-50%);
+  width: 2px;
+  background: var(--gradient-brand);
+  height: 0;
+  transition: height 1.2s ease;
+}
+
+.process-connector.visible {
+  height: 100%;
+}
+
+.process-step {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+  align-items: center;
+}
+
+.process-step-content {
+  padding: var(--space-8);
+  border-radius: var(--radius-xl);
+  background: rgba(18,18,26,0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: var(--border-subtle);
+  position: relative;
+  transition: border-color var(--transition-base);
+}
+
+.process-step:hover .process-step-content {
+  border-color: rgba(124,58,237,0.3);
+}
+
+.process-number-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.process-number {
+  font-family: var(--font-display);
+  font-size: clamp(5rem, 12vw, 10rem);
+  font-weight: 900;
+  line-height: 1;
+  background: var(--gradient-brand);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  opacity: 0.2;
+  user-select: none;
+  transition: opacity var(--transition-base);
+}
+
+.process-step:hover .process-number {
+  opacity: 0.4;
+}
+
+.process-step-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--color-secondary);
+  letter-spacing: 0.1em;
+  margin-bottom: var(--space-3);
+}
+
+.process-step h3 {
+  margin-bottom: var(--space-3);
+}
+
+.process-step p {
+  font-size: 0.9rem;
+}
+
+.process-step-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-lg);
+  background: var(--gradient-brand);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  color: #fff;
+  margin-bottom: var(--space-5);
+  flex-shrink: 0;
+}
+
+@media (min-width: 768px) {
+  .process-connector { display: block; }
+
+  .process-step {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-12);
+  }
+
+  .process-step:nth-child(even) .process-step-content {
+    order: -1;
+  }
+
+  .process-step:nth-child(even) .process-number-wrap {
+    order: 1;
+  }
+}
